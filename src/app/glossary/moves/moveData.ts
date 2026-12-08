@@ -103,18 +103,42 @@ export const moveTable: MoveTerm[] = [
     name: "ランジ",
     kana: "らんじ",
     description: "大きく跳んで遠いホールドを取りにいくダイナミックなムーブ。",
+    images: [
+      {
+        src: "/images/move/dyno/dyno-1.png",
+        alt: "壁から両足が離れて宙に浮いた状態で、上の赤いホールドを両手で掴むクライマー",
+        width: 300,
+        height: 360,
+      },
+    ],
   },
   {
     id: "deadpoint",
     name: "デッドポイント",
     kana: "でっどぽいんと",
     description: "体が最も高く上がり静止に近づく一瞬を狙ってホールドを取る動き。",
+    images: [
+      {
+        src: "/images/move/deadpoint/deadpoint-1.png",
+        alt: "左手と両足で壁に残ったまま、右手を伸ばして上の赤いホールドを捉えるクライマー",
+        width: 300,
+        height: 360,
+      },
+    ],
   },
   {
     id: "smearing",
     name: "スメアリング",
     kana: "すめありんぐ",
     description: "ホールドではなく壁面に足裏全体を押し当てて摩擦で立ち込む足使い。",
+    images: [
+      {
+        src: "/images/move/smearing/smearing-1.png",
+        alt: "ホールドのない壁面に右足の裏を押し当て、摩擦で体を支えながら上の青いホールドを掴むクライマー",
+        width: 300,
+        height: 360,
+      },
+    ],
   },
   {
     id: "gaston",
@@ -126,7 +150,15 @@ export const moveTable: MoveTerm[] = [
     id: "undercling",
     name: "アンダークリング",
     kana: "あんだーくりんぐ",
-    description: "下向きのホールドを下から持ち、足を高く上げるために使う持ち方。",
+    description: "下向きのホールドを下から持ち、足を高く上げるために使う持ち方。通称「アンダー」と呼ばれる。",
+    images: [
+      {
+        src: "/images/move/undercling/undercling-1.png",
+        alt: "下向きの赤いホールドを両手で下から持ち、足を高く上げて体を壁に引き付けるクライマー",
+        width: 360,
+        height: 271,
+      },
+    ],
   },
   {
     id: "mantle",
