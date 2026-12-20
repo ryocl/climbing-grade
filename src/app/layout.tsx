@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import Image from "next/image";
 import Link from "next/link";
+import { ServiceWorkerRegistrar } from "./ServiceWorkerRegistrar";
 import { SiteNav } from "./SiteNav";
 import { SITE_DESCRIPTION, SITE_NAME, THEME_COLOR } from "@/lib/siteConfig";
 import { SITE_URL } from "@/lib/siteUrl";
@@ -100,6 +101,7 @@ export default function RootLayout({
 
         <Analytics />
         <SpeedInsights />
+        <ServiceWorkerRegistrar />
       </body>
     </html>
   );
