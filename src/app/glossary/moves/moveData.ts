@@ -154,7 +154,7 @@ export const moveTable: MoveTerm[] = [
     images: [
       {
         src: "/images/move/undercling/undercling-1.png",
-        alt: "下向きの赤いホールドを両手で下から持ち、足を高く上げて体を壁に引き付けるクライマー",
+        alt: "下向きの赤いホールドを両手で下から持ち、足を高く上げて壁に体を寄せるクライマー",
         width: 360,
         height: 271,
       },
@@ -165,5 +165,13 @@ export const moveTable: MoveTerm[] = [
     name: "マントル",
     kana: "まんとる",
     description: "ホールドや棚に手を乗せて体を押し上げ、腕立てのように乗り込む動き。",
+    images: [
+      {
+        src: "/images/move/mantle/mantle-1.png",
+        alt: "赤いボリュームの上に両手をついて体を押し上げ、足を上げて乗り込もうとするクライマー",
+        width: 300,
+        height: 360,
+      },
+    ],
   },
 ];
