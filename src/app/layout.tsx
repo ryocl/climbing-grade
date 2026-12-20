@@ -61,12 +61,24 @@ export default function RootLayout({
             </div>
           </header>
           <nav className="w-full border-b border-sky-400 bg-sky-300">
-            <div className="mx-auto w-full max-w-250 px-4 pt-3">
-              <Link href="/" className="text-lg font-bold text-zinc-900">
-                {SITE_NAME}
-              </Link>
+            <div className="relative mx-auto w-full max-w-250">
+              <div className="px-4 pt-3">
+                <Link href="/" className="text-lg font-bold text-zinc-900">
+                  {SITE_NAME}
+                </Link>
+              </div>
+              <SiteNav />
+              <div className="absolute bottom-0 right-0 aspect-260/238 w-17 min-[400px]:top-0 min-[400px]:w-auto">
+                <Image
+                  src="/images/image/nav-character.png"
+                  alt=""
+                  fill
+                  priority
+                  className="object-contain"
+                  sizes="110px"
+                />
+              </div>
             </div>
-            <SiteNav />
           </nav>
           <div className="mx-auto flex w-full max-w-250 bg-zinc-50">
             <main className="flex w-full flex-col items-center bg-white sm:items-start">
