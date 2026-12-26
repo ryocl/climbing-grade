@@ -1,19 +1,6 @@
-export interface MoveImage {
-  src: string;
-  alt: string;
-  width: number;
-  height: number;
-}
+import type { GlossaryEntry } from "../filterGlossaryEntries";
 
-export interface MoveTerm {
-  id: string;
-  name: string;
-  kana: string;
-  description: string;
-  images?: MoveImage[];
-}
-
-export const moveTable: MoveTerm[] = [
+export const moveTable: GlossaryEntry[] = [
   {
     id: "flagging",
     name: "フラッギング",

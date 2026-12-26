@@ -1,4 +1,4 @@
-import { MoveSearch } from "./MoveSearch";
+import { GlossarySearch } from "../GlossarySearch";
 import { moveTable } from "./moveData";
 
 export default function GlossaryMovesPage() {
@@ -6,7 +6,12 @@ export default function GlossaryMovesPage() {
     <div className="w-full px-4 py-8">
       <h2 className="text-xl font-bold text-amber-700">ムーブ辞典</h2>
       <div className="mt-6">
-        <MoveSearch moves={moveTable} />
+        <GlossarySearch
+          entries={moveTable}
+          searchLabel="ムーブを検索"
+          placeholder="例: ヒールフック、でっどぽいんと"
+          emptyMessage="該当するムーブが見つかりませんでした。"
+        />
       </div>
     </div>
   );
